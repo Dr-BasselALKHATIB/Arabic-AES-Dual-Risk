@@ -1,0 +1,201 @@
+{
+  "run_id": "20261223_094244_7c46d51a",
+  "included": [
+    {
+      "path": "results/Budget_Optimization_Main.csv",
+      "sha256": "0a2a794e643f6bede9b0384184970396b5d87306fd91232a6aca456b2b9d3471"
+    },
+    {
+      "path": "results/Budget_Optimization_Results.csv",
+      "sha256": "9c491ab4b6f3f14224306c9eca06ac5962e0c01c917818c316bd1fb65a8ecab2"
+    },
+    {
+      "path": "results/Dual_Risk_Pilot_Validation.csv",
+      "sha256": "996747cacf64f141c6ba1c1fb8a099656a91df9004321dd9bb8d3cb8ae0ff460"
+    },
+    {
+      "path": "results/Dual_Risk_Policy_Grid.csv",
+      "sha256": "f53b29410a50bc6dd07529fc81b006b0a5b27b1c704390b85c73f8f9d4545bc8"
+    },
+    {
+      "path": "results/Extended_Feature_Ablation.csv",
+      "sha256": "be78978383ad1f987cd13f561e8024185abccc5416f3cc9bc5ddf55088242c03"
+    },
+    {
+      "path": "results/Final_Bootstrap_Acceptance_Samples.csv",
+      "sha256": "99e6e60ee021bf067dec180e924485f5b48c7590786fac8829378358b6fd8147"
+    },
+    {
+      "path": "results/Final_Bootstrap_CI.csv",
+      "sha256": "3641c0655d2742a1a78b4567aa3dcba0e079c11636aa80902c37ed12d6adc8fa"
+    },
+    {
+      "path": "results/Final_Bootstrap_Loss_Samples.csv",
+      "sha256": "8835990cab0a1d64f0577f8ef55222e4def136774a6fb143edf8ddba282a1862"
+    },
+    {
+      "path": "config/Final_Methodology_Config.json",
+      "sha256": "170c24acb705b4942e508682b634b5992946e873b26521bc6b41c1dd3819deab"
+    },
+    {
+      "path": "config/Final_Methodology_SHA256.txt",
+      "sha256": "de78917b2e9b50cca96928bbc14ae7869c242f8833874b7172c10297d55de895"
+    },
+    {
+      "path": "results/Final_Paired_Statistics.csv",
+      "sha256": "eb61638fdadb3169375a29d881fefa245841882ebcd2dedecb4488e966534071"
+    },
+    {
+      "path": "results/Final_Test_Main_Scenario.csv",
+      "sha256": "bdb3c05c3a6ef9c1fc55eefc529f4f23e829962ab5d2e95891b54ef2fdad5761"
+    },
+    {
+      "path": "results/Final_Test_Overall_Sensitivity.csv",
+      "sha256": "271516e6f4c2b12b373ef9bf685e096736dbc99408ec7ca8e2131510ac5f35c8"
+    },
+    {
+      "path": "results/Final_Test_Policy_Results.csv",
+      "sha256": "67223a85db678619f33008007bd181e73a15b2df5b9cc8346b78d231c79d381d"
+    },
+    {
+      "path": "results/Final_Test_Prediction_Metrics.csv",
+      "sha256": "740a9080135955a9e8a1edf3cff17f8c412e9d3f185cf8b7dd71899740b4dc35"
+    },
+    {
+      "path": "results/Final_Test_Primary_Endpoint.csv",
+      "sha256": "3154f2d69813f96c4585b2cc2e9742924526d1da1349d5f722d64cf46446f107"
+    },
+    {
+      "path": "results/Final_Test_Scenario_Summary.csv",
+      "sha256": "4084e34fa8a14d5a9622c618834ec5736c971bfb76df7427d6da3398052aea25"
+    },
+    {
+      "path": "results/Intervention_Effectiveness_Sensitivity.csv",
+      "sha256": "0f90269166dfc9e0641b86cc2eeec99908d59f78ff85adb2bcee4ff7d032c32a"
+    },
+    {
+      "path": "results/Intervention_Overall_Results.csv",
+      "sha256": "e75437ddff97d8d4cdab52149fc0ad79ff7927953bf183db91f1e1818cb7b888"
+    },
+    {
+      "path": "results/Intervention_Scenario_Summary.csv",
+      "sha256": "d0e10fba27c4a5c16c542330c672c1afa3ad71a049f4491224cf5d7f3ca82574"
+    },
+    {
+      "path": "results/LOQO_Aggregated_Results.csv",
+      "sha256": "be755e5c598682bc10b1b5c00a7474618129d18a6e259739908a621d89049a7f"
+    },
+    {
+      "path": "results/LOQO_Overall_Results.csv",
+      "sha256": "ccd824c4b22348521ccab3f85aa833c9ae8b4a4bfe5bd9eb3822732a8f6d900b"
+    },
+    {
+      "path": "results/LOQO_Prediction_Metrics.csv",
+      "sha256": "9108d9b8bf60301dafefdd31d3448ed07981b94a6870afdac55b36cdba540cb6"
+    },
+    {
+      "path": "results/LOQO_Question_Budget_Results.csv",
+      "sha256": "e410781638d1cddf8930a8b9845998318fbff6e06f1c961ce1cd7ecd04cf2852"
+    },
+    {
+      "path": "results/LOQO_Scenario_Summary.csv",
+      "sha256": "d9508c0b37961b2bfafe462edd045b0e8f50afa3276e029a79f7e22c693b661a"
+    },
+    {
+      "path": "results/Learnable_Fusion_Coverage.csv",
+      "sha256": "76d18bf81ec8fdede4be88e66b94f3abca2e356c7d02d17f9af50dd692828dd2"
+    },
+    {
+      "path": "results/Learnable_Fusion_Results.csv",
+      "sha256": "fc8cdc75eeb1f95ca7d855685499df04135a1fe5cc0b2aa5e75d4b11aa53806c"
+    },
+    {
+      "path": "results/Matched_Coverage_Comparison.csv",
+      "sha256": "46983f78e76d0940837f0d26efb30aa4cf52551e4aeca0f32057ea5ccd1be10c"
+    },
+    {
+      "path": "results/Moderate_Effectiveness_Main.csv",
+      "sha256": "bf6b4f7fc9b9543ad6c38dbb25911db7fd33d99c61354e145197b27b90e89465"
+    },
+    {
+      "path": "results/Optimizer_Ablation_Main.csv",
+      "sha256": "fc09f750d26cbbd60d6cd9ee4943a2a2b2b2abddea6c7256f91dc29560ba02f4"
+    },
+    {
+      "path": "results/Optimizer_Ablation_Overall.csv",
+      "sha256": "9896a0dc7e4c12bee079929685200ef451cd779229645b92828d6431728fd1c0"
+    },
+    {
+      "path": "results/Optimizer_Ablation_Results.csv",
+      "sha256": "249d305e8a92fd50743655fc8d8ba3d14553d6ae848bd49e7390b20caae51e32"
+    },
+    {
+      "path": "results/Optimizer_Optimality_Summary.csv",
+      "sha256": "f847d088a5550716feb2e447fcac1f51e138612757408ea5cd4cb6681b31b6a7"
+    },
+    {
+      "path": "results/Paper_Dataset_Descriptive.csv",
+      "sha256": "a21d870c522bd215d7978cfc5ea754a1bffdcc9093dca52484d6ef9e638d70ef"
+    },
+    {
+      "path": "results/Paper_Dataset_Partitions.csv",
+      "sha256": "6b679e94114bfa13e99a0811e78cebf3ff077d82d93aca987b957460b8264228"
+    },
+    {
+      "path": "results/Paper_Risk_Descriptive.csv",
+      "sha256": "26f34e9a513bd8e7de181cc2b0e4ec852bb2ac5433856442afc91f43e80848e8"
+    },
+    {
+      "path": "results/Question_Risk_Train.csv",
+      "sha256": "256c74df8e6a7ca358deeec076e91dc18f92e40cacf2a0b06476b5692d5c0dc9"
+    },
+    {
+      "path": "results/Relative_LOQO_Macro.csv",
+      "sha256": "3bd11502e4784f79c8f825429716657230f6c48b5fbc0e74119d785d5e8fac2e"
+    },
+    {
+      "path": "results/Relative_LOQO_Metrics.csv",
+      "sha256": "2cf4750c8ad1dbcae4089d5d0f7a376b43b0dd40651ebe1e877e26c31dccfd18"
+    },
+    {
+      "path": "results/Relative_LOQO_Question_AUC.csv",
+      "sha256": "2fe2411ce5fe582a864f425b8b44fbf6b9112cd699dd03555d47084acfd5bc29"
+    },
+    {
+      "path": "results/Risk_Coverage_AURC.csv",
+      "sha256": "8a5ee50c7cb1dab6f3c442f18a0012291aa8e11df633bbaf8fa92e76450d6a7e"
+    },
+    {
+      "path": "results/Risk_Prevalence_Train.csv",
+      "sha256": "eadc54b56215f9873f526aab4a3f774f5cc552f7d11e684ced82f75ea22ea484"
+    },
+    {
+      "path": "results/Risk_Threshold_Analysis.csv",
+      "sha256": "59caa61d6b5688ddd59e19371588b4e7df66c891ebce63ec133b680ec4e9f577"
+    },
+    {
+      "path": "results/Strong_Budget_Comparison.csv",
+      "sha256": "884bf16fbbcbcd4af9510b9ede0eb85cd383317b077147a8dea3d1ebf3435547"
+    },
+    {
+      "path": "results/Strong_Budget_Main.csv",
+      "sha256": "c9d2763d3b26424d042e9214d1a80cf01420d31b14b06b33b5eeabbf946c9e9d"
+    },
+    {
+      "path": "results/Strong_Risk_Predictors.csv",
+      "sha256": "bb125c84a5e05c517b1c62b7a8d7e15605e8968bbe7309f195c0bc08f5c32f72"
+    }
+  ],
+  "withheld": [
+    "Dual_Risk_Dataset.csv",
+    "Final_Risk_Models.joblib",
+    "Final_Test_Actions.csv",
+    "Final_Test_Predictions.csv",
+    "LOQO_Predictions.csv",
+    "OOF_Risk_Predictions.csv",
+    "Relative_LOQO_Predictions.csv",
+    "Validation_Fusion_Predictions.csv",
+    "Validation_Risk_Predictions.csv",
+    "Validation_Strategy_Predictions.csv"
+  ]
+}

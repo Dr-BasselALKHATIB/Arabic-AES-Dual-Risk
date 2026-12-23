@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when available."
+title: "A Budget-Constrained Dual-Risk Framework for Human-in-the-Loop Automated Arabic Grading"
+authors:
+  - family-names: AlKhatib
+    given-names: Bassel
+repository-code: "https://github.com/Dr-BasselALKHATIB/Arabic-AES-Dual-Risk"
+type: software

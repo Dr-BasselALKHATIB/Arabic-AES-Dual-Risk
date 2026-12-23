@@ -1,0 +1,5 @@
+Optimizer,Optimal_Scenarios,Mean_Gap_Pct,Maximum_Gap_Pct
+Exact_Knapsack,225,0.0,0.0
+Greedy_Utility,8,21.453310695338722,69.66039773098471
+Greedy_Utility_Cost,188,0.0030719053681540977,0.08693693791924688
+Two_Stage_Greedy,169,0.08805645144907893,3.715075694344241

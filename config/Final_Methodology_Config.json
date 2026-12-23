@@ -1,0 +1,149 @@
+{
+    "actions": {
+        "0": "Automatic Acceptance",
+        "1": "Human Review",
+        "2": "Expert Adjudication"
+    },
+    "baseline_strategies": [
+        "Joint_Four_State_RF",
+        "Multi_Output_RF",
+        "Severity_Regression",
+        "Direct_Any_Risk",
+        "Human_Risk_Only",
+        "Model_Risk_Only",
+        "Constant_Baseline"
+    ],
+    "bootstrap": {
+        "confidence_level": 0.95,
+        "grouping": "Group_Key",
+        "iterations": 2000,
+        "random_state": 42,
+        "reoptimize_each_resample": true,
+        "stratification": "Question_ID"
+    },
+    "evaluation_split": "Test",
+    "feature_representation": "Absolute",
+    "features": [
+        "Qwen_Score",
+        "Word_Count",
+        "Character_Count",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error"
+    ],
+    "final_training_splits": [
+        "Train",
+        "Validation"
+    ],
+    "generalization": {
+        "development_only": true,
+        "method": "Leave-One-Question-Out",
+        "relative_features_selected": false
+    },
+    "limitations": [
+        "Limited generalization of human risk prediction to unseen questions",
+        "Hypothetical intervention costs",
+        "Hypothetical intervention effectiveness",
+        "No observed post-intervention outcomes",
+        "Dataset and original LLM outputs reused from previous research"
+    ],
+    "main_scenario": {
+        "action_costs": [
+            0,
+            1,
+            3
+        ],
+        "effectiveness": {
+            "Expert_Human": 0.85,
+            "Expert_Model": 0.95,
+            "Review_Human": 0.2,
+            "Review_Model": 0.8
+        },
+        "human_risk_weight": 1.0
+    },
+    "optimization": "Multiple-Choice Knapsack",
+    "primary_llm": "Qwen3-4B",
+    "primary_policy_metric": "Mean Normalized Residual Risk Loss across five budget levels under the Moderate scenario",
+    "primary_prediction_metrics": [
+        "ROC_AUC",
+        "Average_Precision",
+        "Brier"
+    ],
+    "random_forest": {
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "n_estimators": 300,
+        "n_jobs": -1,
+        "random_state": 42
+    },
+    "research_framework": "Budget-Constrained Dual-Risk Learning",
+    "risk_predictor": "Independent Random Forest Classifiers",
+    "risk_thresholds": {
+        "Human_Risk": 0.2,
+        "Model_Risk": 0.2,
+        "comparison": "strictly_greater",
+        "numerical_tolerance": 1e-09
+    },
+    "secondary_policy_metrics": [
+        "Automatic Acceptance Rate",
+        "Simulated Model Risk Reduction",
+        "Simulated Human Risk Reduction",
+        "Residual Risk Loss",
+        "Overall Sensitivity Analysis"
+    ],
+    "sensitivity_analysis": {
+        "budget_levels": [
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1.0
+        ],
+        "effectiveness_scenarios": {
+            "Conservative": {
+                "Expert_Human": 0.65,
+                "Expert_Model": 0.8,
+                "Review_Human": 0.1,
+                "Review_Model": 0.6
+            },
+            "Idealized": {
+                "Expert_Human": 1.0,
+                "Expert_Model": 1.0,
+                "Review_Human": 0.0,
+                "Review_Model": 1.0
+            },
+            "Limited_Expert": {
+                "Expert_Human": 0.5,
+                "Expert_Model": 0.9,
+                "Review_Human": 0.2,
+                "Review_Model": 0.8
+            },
+            "Moderate": {
+                "Expert_Human": 0.85,
+                "Expert_Model": 0.95,
+                "Review_Human": 0.2,
+                "Review_Model": 0.8
+            },
+            "Strong_Reviewer": {
+                "Expert_Human": 0.85,
+                "Expert_Model": 0.95,
+                "Review_Human": 0.4,
+                "Review_Model": 0.9
+            }
+        },
+        "expert_costs": [
+            2,
+            3,
+            5
+        ],
+        "human_weights": [
+            0.5,
+            1.0,
+            2.0
+        ]
+    }
+}

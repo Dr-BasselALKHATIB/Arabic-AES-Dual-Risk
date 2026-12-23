@@ -1,0 +1,322 @@
+{
+  "run_id": "20261223_094244_7c46d51a",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "numba": "0.64.0",
+    "statsmodels": "0.15.0",
+    "joblib": "1.6.0"
+  },
+  "inputs": [
+    {
+      "path": "Final_Research_v1/Qwen_V2_checkpoint.csv",
+      "sha256": "9b9b2d27f9d9f77065e151492007c13afcfde3327c3d87a7cbdfe5d051b50e4a"
+    },
+    {
+      "path": "Final_Research_v1/ASL_V2_checkpoint.csv",
+      "sha256": "76d9da56af3467fad0d7e56af219daf04b712e4bcd340a360790d3db98c6af8e"
+    },
+    {
+      "path": "Final_Research_v1/split_manifest.csv",
+      "sha256": "c490ac55f02852035976177b1d4c395db86ba8fbf9aa922c26d42d9d576a7045"
+    },
+    {
+      "path": "Final_Research_v1/test_predictions.csv",
+      "sha256": "933551d7d924d5f76cb44fe368ee83214335d5efdbb3d402f0535ed5c58df64a"
+    },
+    {
+      "path": "Dataset/ARAES Dataset - Essays and Marks.csv",
+      "sha256": "105973d0bcf108375ac1ad06df38fc97a339cbf0132f838fca010029bff8a7d0"
+    },
+    {
+      "path": "Dataset/ARAES Dataset - Question List & Rubric (Arabic).csv",
+      "sha256": "0891370265632b2271d15463e2949e7d7856d3f19c18c1ba307313d47abd4f1b"
+    }
+  ],
+  "results": [
+    {
+      "file": "Budget_Optimization_Main.csv",
+      "bytes": 4606,
+      "sha256": "0a2a794e643f6bede9b0384184970396b5d87306fd91232a6aca456b2b9d3471"
+    },
+    {
+      "file": "Budget_Optimization_Results.csv",
+      "bytes": 39820,
+      "sha256": "9c491ab4b6f3f14224306c9eca06ac5962e0c01c917818c316bd1fb65a8ecab2"
+    },
+    {
+      "file": "Dual_Risk_Dataset.csv",
+      "bytes": 1198218,
+      "sha256": "9974fb9fd5730e5c8be2a774f9bf1868aa8ca3961a587bfdbcb7c57922bc79ad"
+    },
+    {
+      "file": "Dual_Risk_Pilot_Validation.csv",
+      "bytes": 2548,
+      "sha256": "996747cacf64f141c6ba1c1fb8a099656a91df9004321dd9bb8d3cb8ae0ff460"
+    },
+    {
+      "file": "Dual_Risk_Policy_Grid.csv",
+      "bytes": 58122,
+      "sha256": "f53b29410a50bc6dd07529fc81b006b0a5b27b1c704390b85c73f8f9d4545bc8"
+    },
+    {
+      "file": "Extended_Feature_Ablation.csv",
+      "bytes": 1966,
+      "sha256": "be78978383ad1f987cd13f561e8024185abccc5416f3cc9bc5ddf55088242c03"
+    },
+    {
+      "file": "Final_Bootstrap_Acceptance_Samples.csv",
+      "bytes": 285397,
+      "sha256": "99e6e60ee021bf067dec180e924485f5b48c7590786fac8829378358b6fd8147"
+    },
+    {
+      "file": "Final_Bootstrap_CI.csv",
+      "bytes": 1099,
+      "sha256": "3641c0655d2742a1a78b4567aa3dcba0e079c11636aa80902c37ed12d6adc8fa"
+    },
+    {
+      "file": "Final_Bootstrap_Loss_Samples.csv",
+      "bytes": 299199,
+      "sha256": "8835990cab0a1d64f0577f8ef55222e4def136774a6fb143edf8ddba282a1862"
+    },
+    {
+      "file": "Final_Methodology_Config.json",
+      "bytes": 4165,
+      "sha256": "170c24acb705b4942e508682b634b5992946e873b26521bc6b41c1dd3819deab"
+    },
+    {
+      "file": "Final_Methodology_SHA256.txt",
+      "bytes": 64,
+      "sha256": "de78917b2e9b50cca96928bbc14ae7869c242f8833874b7172c10297d55de895"
+    },
+    {
+      "file": "Final_Paired_Statistics.csv",
+      "bytes": 1184,
+      "sha256": "eb61638fdadb3169375a29d881fefa245841882ebcd2dedecb4488e966534071"
+    },
+    {
+      "file": "Final_Risk_Models.joblib",
+      "bytes": 6699370,
+      "sha256": "428c2671b2b7c081621e57bfe518c86ea7650ea1edf2f9589d2cf148f3a75feb"
+    },
+    {
+      "file": "Final_Test_Actions.csv",
+      "bytes": 342948,
+      "sha256": "d509ec9b4b38dcf624f015719697155134ee0419f3387a72db151ca70ffd3f6b"
+    },
+    {
+      "file": "Final_Test_Main_Scenario.csv",
+      "bytes": 7628,
+      "sha256": "bdb3c05c3a6ef9c1fc55eefc529f4f23e829962ab5d2e95891b54ef2fdad5761"
+    },
+    {
+      "file": "Final_Test_Overall_Sensitivity.csv",
+      "bytes": 655,
+      "sha256": "271516e6f4c2b12b373ef9bf685e096736dbc99408ec7ca8e2131510ac5f35c8"
+    },
+    {
+      "file": "Final_Test_Policy_Results.csv",
+      "bytes": 325484,
+      "sha256": "67223a85db678619f33008007bd181e73a15b2df5b9cc8346b78d231c79d381d"
+    },
+    {
+      "file": "Final_Test_Prediction_Metrics.csv",
+      "bytes": 847,
+      "sha256": "740a9080135955a9e8a1edf3cff17f8c412e9d3f185cf8b7dd71899740b4dc35"
+    },
+    {
+      "file": "Final_Test_Predictions.csv",
+      "bytes": 132473,
+      "sha256": "42b5fc7491f12259c433d73e5d987aace0cf5f47b3126865d092d8618786a62c"
+    },
+    {
+      "file": "Final_Test_Primary_Endpoint.csv",
+      "bytes": 601,
+      "sha256": "3154f2d69813f96c4585b2cc2e9742924526d1da1349d5f722d64cf46446f107"
+    },
+    {
+      "file": "Final_Test_Scenario_Summary.csv",
+      "bytes": 969,
+      "sha256": "4084e34fa8a14d5a9622c618834ec5736c971bfb76df7427d6da3398052aea25"
+    },
+    {
+      "file": "Intervention_Effectiveness_Sensitivity.csv",
+      "bytes": 298003,
+      "sha256": "0f90269166dfc9e0641b86cc2eeec99908d59f78ff85adb2bcee4ff7d032c32a"
+    },
+    {
+      "file": "Intervention_Overall_Results.csv",
+      "bytes": 644,
+      "sha256": "e75437ddff97d8d4cdab52149fc0ad79ff7927953bf183db91f1e1818cb7b888"
+    },
+    {
+      "file": "Intervention_Scenario_Summary.csv",
+      "bytes": 970,
+      "sha256": "d0e10fba27c4a5c16c542330c672c1afa3ad71a049f4491224cf5d7f3ca82574"
+    },
+    {
+      "file": "LOQO_Aggregated_Results.csv",
+      "bytes": 194152,
+      "sha256": "be755e5c598682bc10b1b5c00a7474618129d18a6e259739908a621d89049a7f"
+    },
+    {
+      "file": "LOQO_Overall_Results.csv",
+      "bytes": 568,
+      "sha256": "ccd824c4b22348521ccab3f85aa833c9ae8b4a4bfe5bd9eb3822732a8f6d900b"
+    },
+    {
+      "file": "LOQO_Prediction_Metrics.csv",
+      "bytes": 6262,
+      "sha256": "9108d9b8bf60301dafefdd31d3448ed07981b94a6870afdac55b36cdba540cb6"
+    },
+    {
+      "file": "LOQO_Predictions.csv",
+      "bytes": 307817,
+      "sha256": "2706ba8f3b07125ff4a327061a222c77406bbcdf3c8216da0195f3b224ce29b6"
+    },
+    {
+      "file": "LOQO_Question_Budget_Results.csv",
+      "bytes": 789505,
+      "sha256": "e410781638d1cddf8930a8b9845998318fbff6e06f1c961ce1cd7ecd04cf2852"
+    },
+    {
+      "file": "LOQO_Scenario_Summary.csv",
+      "bytes": 849,
+      "sha256": "d9508c0b37961b2bfafe462edd045b0e8f50afa3276e029a79f7e22c693b661a"
+    },
+    {
+      "file": "Learnable_Fusion_Coverage.csv",
+      "bytes": 6202,
+      "sha256": "76d18bf81ec8fdede4be88e66b94f3abca2e356c7d02d17f9af50dd692828dd2"
+    },
+    {
+      "file": "Learnable_Fusion_Results.csv",
+      "bytes": 1440,
+      "sha256": "fc8cdc75eeb1f95ca7d855685499df04135a1fe5cc0b2aa5e75d4b11aa53806c"
+    },
+    {
+      "file": "Matched_Coverage_Comparison.csv",
+      "bytes": 11571,
+      "sha256": "46983f78e76d0940837f0d26efb30aa4cf52551e4aeca0f32057ea5ccd1be10c"
+    },
+    {
+      "file": "Moderate_Effectiveness_Main.csv",
+      "bytes": 6940,
+      "sha256": "bf6b4f7fc9b9543ad6c38dbb25911db7fd33d99c61354e145197b27b90e89465"
+    },
+    {
+      "file": "OOF_Risk_Predictions.csv",
+      "bytes": 43228,
+      "sha256": "6d4971da0b71b93ba8fe5f502d23c0940a90e09b5e9136c3aae3a4344043c969"
+    },
+    {
+      "file": "Optimizer_Ablation_Main.csv",
+      "bytes": 4144,
+      "sha256": "fc09f750d26cbbd60d6cd9ee4943a2a2b2b2abddea6c7256f91dc29560ba02f4"
+    },
+    {
+      "file": "Optimizer_Ablation_Overall.csv",
+      "bytes": 603,
+      "sha256": "9896a0dc7e4c12bee079929685200ef451cd779229645b92828d6431728fd1c0"
+    },
+    {
+      "file": "Optimizer_Ablation_Results.csv",
+      "bytes": 184471,
+      "sha256": "249d305e8a92fd50743655fc8d8ba3d14553d6ae848bd49e7390b20caae51e32"
+    },
+    {
+      "file": "Optimizer_Optimality_Summary.csv",
+      "bytes": 263,
+      "sha256": "f847d088a5550716feb2e447fcac1f51e138612757408ea5cd4cb6681b31b6a7"
+    },
+    {
+      "file": "Paper_Dataset_Descriptive.csv",
+      "bytes": 527,
+      "sha256": "a21d870c522bd215d7978cfc5ea754a1bffdcc9093dca52484d6ef9e638d70ef"
+    },
+    {
+      "file": "Paper_Dataset_Partitions.csv",
+      "bytes": 142,
+      "sha256": "6b679e94114bfa13e99a0811e78cebf3ff077d82d93aca987b957460b8264228"
+    },
+    {
+      "file": "Paper_Risk_Descriptive.csv",
+      "bytes": 628,
+      "sha256": "26f34e9a513bd8e7de181cc2b0e4ec852bb2ac5433856442afc91f43e80848e8"
+    },
+    {
+      "file": "Question_Risk_Train.csv",
+      "bytes": 350,
+      "sha256": "256c74df8e6a7ca358deeec076e91dc18f92e40cacf2a0b06476b5692d5c0dc9"
+    },
+    {
+      "file": "Relative_LOQO_Macro.csv",
+      "bytes": 672,
+      "sha256": "3bd11502e4784f79c8f825429716657230f6c48b5fbc0e74119d785d5e8fac2e"
+    },
+    {
+      "file": "Relative_LOQO_Metrics.csv",
+      "bytes": 6032,
+      "sha256": "2cf4750c8ad1dbcae4089d5d0f7a376b43b0dd40651ebe1e877e26c31dccfd18"
+    },
+    {
+      "file": "Relative_LOQO_Predictions.csv",
+      "bytes": 563756,
+      "sha256": "ca403d9275ff0e5ccf223eac81c05814a75eb9d5052c9177eb238896f4edfcc5"
+    },
+    {
+      "file": "Relative_LOQO_Question_AUC.csv",
+      "bytes": 1137,
+      "sha256": "2fe2411ce5fe582a864f425b8b44fbf6b9112cd699dd03555d47084acfd5bc29"
+    },
+    {
+      "file": "Risk_Coverage_AURC.csv",
+      "bytes": 888,
+      "sha256": "8a5ee50c7cb1dab6f3c442f18a0012291aa8e11df633bbaf8fa92e76450d6a7e"
+    },
+    {
+      "file": "Risk_Prevalence_Train.csv",
+      "bytes": 1282,
+      "sha256": "eadc54b56215f9873f526aab4a3f774f5cc552f7d11e684ced82f75ea22ea484"
+    },
+    {
+      "file": "Risk_Threshold_Analysis.csv",
+      "bytes": 2564,
+      "sha256": "59caa61d6b5688ddd59e19371588b4e7df66c891ebce63ec133b680ec4e9f577"
+    },
+    {
+      "file": "Strong_Budget_Comparison.csv",
+      "bytes": 33476,
+      "sha256": "884bf16fbbcbcd4af9510b9ede0eb85cd383317b077147a8dea3d1ebf3435547"
+    },
+    {
+      "file": "Strong_Budget_Main.csv",
+      "bytes": 3996,
+      "sha256": "c9d2763d3b26424d042e9214d1a80cf01420d31b14b06b33b5eeabbf946c9e9d"
+    },
+    {
+      "file": "Strong_Risk_Predictors.csv",
+      "bytes": 702,
+      "sha256": "bb125c84a5e05c517b1c62b7a8d7e15605e8968bbe7309f195c0bc08f5c32f72"
+    },
+    {
+      "file": "Validation_Fusion_Predictions.csv",
+      "bytes": 61577,
+      "sha256": "a8f772837538435df2c2210777b29dd1124231973c6cb93460678bd4c630b0fa"
+    },
+    {
+      "file": "Validation_Risk_Predictions.csv",
+      "bytes": 24224,
+      "sha256": "a903e8cadbf59c4b005064c2345f27dc8f8928839bcd4e70ed45dc944fdb2de6"
+    },
+    {
+      "file": "Validation_Strategy_Predictions.csv",
+      "bytes": 45306,
+      "sha256": "d4c845db7f0b3248f85a6a9f3fcce72acb04c071b5ea7e24bba43ebbc26f883e"
+    }
+  ]
+}
